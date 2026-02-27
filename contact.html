@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Cookie Auto Electrical Performance Shop for a quote or performance consultation. Call 372-9515 or use our online form.">
+    <title>Contact Us | Cookie Auto Electrical Performance Shop</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">COOKIE <span>AUTO ELECTRICAL</span></a>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="performance-services.html">Performance</a></li>
+                    <li><a href="gallery.html">Builds</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="tel:3729515" class="header-cta"><i class="fas fa-phone"></i> 372-9515</a>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Ready to upgrade? Get in touch for a quote or consultation.</p>
+        </div>
+    </section>
+
+    <!-- Contact Info & Form Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Contact Info -->
+                <div class="contact-info-panel">
+                    <h2>Get In Touch</h2>
+                    <p>Have a question about your vehicle? Call, WhatsApp, or visit us. We're here to help.</p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:3729515">372-9515</a></p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/3729515">372-9515</a></p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon - Fri: 8:00 AM - 5:00 PM</p>
+                                <p>Sat: 8:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12345!2d0!3d0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAwJzAwLjAiTiAwwrAwMCcwMC4wIkU!5e0!3m2!1sen!2s!4v1234567890" 
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Forms -->
+                <div class="contact-forms-panel">
+                    <div class="form-tabs">
+                        <button class="tab-btn active" data-target="quote-form">Quote Request</button>
+                        <button class="tab-btn" data-target="performance-form">Performance Consultation</button>
+                    </div>
+
+                    <!-- Quote Request Form -->
+                    <form id="quote-form" class="active">
+                        <h3>Installation / Quote Request</h3>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" name="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Email (Optional)">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="make" placeholder="Vehicle Make" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="model" placeholder="Vehicle Model" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="number" name="year" placeholder="Year" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="" disabled selected>Service Required</option>
+                                <option value="diagnostics">Diagnostics</option>
+                                <option value="audio">Audio Installation</option>
+                                <option value="lighting">Lighting Upgrades</option>
+                                <option value="security">Security / Alarms</option>
+                                <option value="wiring">Wiring Repairs</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="description" placeholder="Description of issue or installation needed" rows="4" required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="budget" placeholder="Budget Range (Optional)">
+                            </div>
+                            <div class="form-group">
+                                <select name="contact_method">
+                                    <option value="phone">Preferred Contact: Phone</option>
+                                    <option value="whatsapp">Preferred Contact: WhatsApp</option>
+                                    <option value="email">Preferred Contact: Email</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Optional: Upload Image of Vehicle/Part</label>
+                            <input type="file" name="image" accept="image/*">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Send Quote Request</button>
+                    </form>
+
+                    <!-- Performance Consultation Form -->
+                    <form id="performance-form">
+                        <h3>Performance Build Consultation</h3>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" name="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="vehicle" placeholder="Vehicle (Make, Model, Year)" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="modifications" placeholder="Current vehicle modifications" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="goals" placeholder="Performance goals" rows="3" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="upgrades" placeholder="Electrical upgrades planned" rows="3"></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="budget" placeholder="Estimated Budget" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" onfocus="(this.type='date')" name="date" placeholder="Preferred Date for Consultation" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Book Performance Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="logo">COOKIE <span>AUTO ELECTRICAL</span></a>
+                    <p>Providing top-tier auto electrical services and performance upgrades since [Year]. Owned and operated by Kelvin Garcia.</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-phone"></i> <a href="tel:3729515">372-9515</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/3729515">WhatsApp: 372-9515</a></p>
+                    <p><i class="fas fa-user"></i> Kelvin Garcia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cookie Auto Electrical Performance Shop. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/3729515" class="float-btn whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:3729515" class="float-btn call-btn"><i class="fas fa-phone"></i></a>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Form Tab Switching
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const forms = document.querySelectorAll('.contact-forms-panel form');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.target;
+                
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                forms.forEach(form => {
+                    if (form.id === target) {
+                        form.classList.add('active');
+                    } else {
+                        form.classList.remove('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
